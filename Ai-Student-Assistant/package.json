@@ -1,0 +1,27 @@
+{
+  "name": "ai-student-assistant",
+  "version": "1.0.0",
+  "description": "AI-Powered Student Assistant - MERN Stack with Google Gemini API Integration",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "dev": "echo Run 'npm run dev' in both server and client folders separately",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev"
+  },
+  "keywords": [
+    "mern",
+    "ai",
+    "gemini",
+    "react",
+    "nodejs",
+    "express",
+    "education",
+    "student-assistant"
+  ],
+  "author": "Mohammed Abdul Kareem",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-student-assistant"
+  }
+}
